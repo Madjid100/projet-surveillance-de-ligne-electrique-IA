@@ -1,0 +1,15 @@
+# Environnements virtuels
+myvenv/
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Fichiers secrets
+.env
+
+# Fichiers ML / logs / modèles
+app/catboost_info/
+*.pkl
